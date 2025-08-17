@@ -1,0 +1,37 @@
+# Node
+node_modules/
+
+# TypeScript build output
+/dist/
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Testing / coverage
+coverage/
+.nyc_output/
+
+# Env files
+.env
+.env.*
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Misc caches
+.cache/
+.tmp/ 
+
+# Zig artifacts
+zig-out/
+.zig-cache/ 
+
+# Uploads
+uploads/
